@@ -1,0 +1,5 @@
+name: WolfyAutoCraft
+version: '${project.version}'
+main: ru.valerchik.wolfyautocraft.WolfyAutoCraft
+api-version: '1.16'
+authors: [valerchik123]
